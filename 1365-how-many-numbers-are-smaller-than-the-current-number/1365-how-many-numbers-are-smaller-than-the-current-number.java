@@ -1,0 +1,14 @@
+class Solution {
+    public int[] smallerNumbersThanCurrent(int[] nums) {
+        int[] res=new int[nums.length];
+        for(int i=0;i<nums.length;i++){
+            int p=nums[i];
+            int c=0;
+            for(int j=0;j<nums.length;j++){
+                if(nums[j]<p) c++;
+            }
+            res[i]=c;
+        }
+        return res;
+    }
+}
