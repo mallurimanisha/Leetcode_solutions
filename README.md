@@ -49,6 +49,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0645-set-mismatch) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Linked List
@@ -91,6 +92,7 @@
 | [0496-next-greater-element-i](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0645-set-mismatch](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0645-set-mismatch) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -164,4 +166,8 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0496-next-greater-element-i) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 <!---LeetCode Topics End-->
