@@ -7,6 +7,7 @@
 | [0070-climbing-stairs](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0263-ugly-number) |
+| [0504-base-7](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0507-perfect-number) |
 | [1137-n-th-tribonacci-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1486-xor-operation-in-an-array) |
@@ -136,6 +137,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0020-valid-parentheses) |
+| [0504-base-7](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0504-base-7) |
 | [2942-find-words-containing-character](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2942-find-words-containing-character) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
