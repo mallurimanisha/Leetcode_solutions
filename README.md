@@ -12,6 +12,7 @@
 | [0507-perfect-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0507-perfect-number) |
 | [1137-n-th-tribonacci-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1486-xor-operation-in-an-array) |
+| [1492-the-kth-factor-of-n](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -183,4 +184,12 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0229-majority-element-ii) |
+## Number Theory
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1492-the-kth-factor-of-n) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
