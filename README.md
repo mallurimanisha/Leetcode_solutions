@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0202-happy-number) |
@@ -116,6 +117,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0213-house-robber-ii) |
@@ -201,4 +203,8 @@
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1492-the-kth-factor-of-n) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
