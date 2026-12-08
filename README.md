@@ -93,6 +93,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0001-two-sum) |
+| [0063-unique-paths-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0063-unique-paths-ii) |
 | [0198-house-robber](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0229-majority-element-ii) |
@@ -118,6 +119,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0213-house-robber-ii) |
@@ -154,6 +156,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0063-unique-paths-ii) |
 | [1672-richest-customer-wealth](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
 |  |
