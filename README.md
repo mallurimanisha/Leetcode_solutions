@@ -106,6 +106,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0645-set-mismatch](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0724-find-pivot-index) |
+| [0931-minimum-falling-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -127,6 +128,7 @@
 | [0120-triangle](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0213-house-robber-ii) |
+| [0931-minimum-falling-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
@@ -162,6 +164,7 @@
 | ------- |
 | [0063-unique-paths-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0064-minimum-path-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1672-richest-customer-wealth](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
 |  |
