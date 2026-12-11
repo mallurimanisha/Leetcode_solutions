@@ -100,6 +100,7 @@
 | [0213-house-robber-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
+| [0416-partition-equal-subset-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0496-next-greater-element-i) |
@@ -129,6 +130,7 @@
 | [0120-triangle](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0213-house-robber-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1463-cherry-pickup-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1463-cherry-pickup-ii) |
@@ -221,4 +223,12 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
