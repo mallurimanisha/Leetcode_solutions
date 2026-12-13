@@ -164,6 +164,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0504-base-7](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0504-base-7) |
+| [1844-replace-all-digits-with-characters](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2942-find-words-containing-character](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2942-find-words-containing-character) |
 | [3884-first-matching-character-from-both-ends](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
