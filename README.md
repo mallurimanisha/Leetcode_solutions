@@ -101,6 +101,7 @@
 | [0213-house-robber-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0238-product-of-array-except-self) |
+| [0322-coin-change](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
@@ -133,6 +134,7 @@
 | [0120-triangle](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0494-target-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0931-minimum-falling-path-sum) |
@@ -233,6 +235,7 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
@@ -244,4 +247,12 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0494-target-sum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
