@@ -145,6 +145,7 @@
 | [0518-coin-change-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0518-coin-change-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1463-cherry-pickup-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1463-cherry-pickup-ii) |
 ## Memoization
 |  |
@@ -174,6 +175,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0504-base-7](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0504-base-7) |
+| [1143-longest-common-subsequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2942-find-words-containing-character](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2942-find-words-containing-character) |
@@ -264,4 +266,8 @@
 | ------- |
 | [0322-coin-change](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0518-coin-change-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
