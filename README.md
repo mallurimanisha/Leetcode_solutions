@@ -131,6 +131,7 @@
 | [2942-find-words-containing-character](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2942-find-words-containing-character) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -192,6 +193,7 @@
 | [0931-minimum-falling-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1463-cherry-pickup-ii) |
 | [1672-richest-customer-wealth](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1672-richest-customer-wealth) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Binary Search
 |  |
 | ------- |
@@ -276,4 +278,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
