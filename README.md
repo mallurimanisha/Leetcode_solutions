@@ -79,6 +79,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0202-happy-number) |
+| [0922-sort-array-by-parity-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -118,6 +119,7 @@
 | [0645-set-mismatch](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0645-set-mismatch) |
 | [0724-find-pivot-index](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0739-daily-temperatures) |
+| [0922-sort-array-by-parity-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
@@ -175,6 +177,7 @@
 | ------- |
 | [0229-majority-element-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0645-set-mismatch) |
+| [0922-sort-array-by-parity-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
