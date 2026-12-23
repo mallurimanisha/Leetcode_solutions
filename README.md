@@ -101,6 +101,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 | [0063-unique-paths-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0120-triangle) |
@@ -187,6 +188,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0504-base-7](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0504-base-7) |
 | [1143-longest-common-subsequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
@@ -295,4 +297,8 @@
 |  |
 | ------- |
 | [3898-find-the-degree-of-each-vertex](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
