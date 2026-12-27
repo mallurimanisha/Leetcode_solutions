@@ -54,6 +54,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0645-set-mismatch) |
@@ -193,6 +194,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0020-valid-parentheses) |
+| [0383-ransom-note](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0383-ransom-note) |
 | [0504-base-7](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0504-base-7) |
 | [1143-longest-common-subsequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1768-merge-strings-alternately) |
@@ -240,6 +242,7 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0383-ransom-note) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
