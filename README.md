@@ -196,6 +196,7 @@
 | [0020-valid-parentheses](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0383-ransom-note](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0383-ransom-note) |
 | [0504-base-7](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0504-base-7) |
+| [0796-rotate-string](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0796-rotate-string) |
 | [1143-longest-common-subsequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1844-replace-all-digits-with-characters) |
@@ -312,4 +313,8 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0053-maximum-subarray) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
