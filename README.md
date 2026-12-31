@@ -293,6 +293,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0100-same-tree) |
 | [0322-coin-change](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0322-coin-change) |
 ## Complete Knapsack
 |  |
@@ -319,4 +320,16 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0796-rotate-string) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
