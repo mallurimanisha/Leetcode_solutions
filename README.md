@@ -133,6 +133,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1463-cherry-pickup-ii](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1463-cherry-pickup-ii) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1652-defuse-the-bomb](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1652-defuse-the-bomb) |
 | [1672-richest-customer-wealth](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -332,4 +333,8 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0100-same-tree) |
+## Sliding Window
+|  |
+| ------- |
+| [1652-defuse-the-bomb](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1652-defuse-the-bomb) |
 <!---LeetCode Topics End-->
