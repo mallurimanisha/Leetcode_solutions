@@ -61,6 +61,7 @@
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -202,6 +203,7 @@
 | [0796-rotate-string](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/0796-rotate-string) |
 | [1143-longest-common-subsequence](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/mallurimanisha/Leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
